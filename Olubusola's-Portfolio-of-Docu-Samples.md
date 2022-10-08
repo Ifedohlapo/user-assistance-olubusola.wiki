@@ -7,5 +7,4 @@ Here is my documentation
 | write up | write up | write up | 
 | write up | write up | write up | 
 
-
-![This is a winter snowy day](https://github.com/Ifedohlapo/user-assistance-olubusola/blob/main/333d22646ac41b39c459754fe9dfe380.jpg)
+![This is Open Access logo](https://github.com/Ifedohlapo/user-assistance-olubusola/blob/main/OPEN%20ACCESS.png)
