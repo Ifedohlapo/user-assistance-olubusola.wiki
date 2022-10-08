@@ -8,3 +8,5 @@ Here is my documentation
 | write up | write up | write up | 
 
 ![This is Open Access logo](https://github.com/Ifedohlapo/user-assistance-olubusola/blob/main/OPEN%20ACCESS.png)
+
+[ifedohlapo@gmail.com](mailto:ifedohlapo@gmail.com)
